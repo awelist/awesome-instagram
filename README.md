@@ -63,6 +63,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Hootsuite](https://hootsuite.com/) – Plan and monitor Instagram content.
 - [Canva](https://www.canva.com/create/instagram-posts/) – Design tools specifically for Instagram visuals.
 - [Instagram Creator Studio](https://business.facebook.com/creatorstudio/) – Manage content, monetization, and insights for Instagram accounts.
+- [FacelessShorts](https://facelessshorts.io/) – Faceless short-form video series with scheduled publishing to Reels, TikTok, and Shorts.
 
 ## Third-Party Tools
 
