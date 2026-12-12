@@ -54,6 +54,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Instagram Insights](https://business.instagram.com/insights) – Official analytics for business accounts.
 - [Social Blade: Instagram](https://socialblade.com/instagram/) – Public account stats and analytics.
 - [HypeAuditor](https://hypeauditor.com/) – Influencer analytics and audience verification.
+- [Nolyn Reels Views Checker](https://www.nolyn.ai/tools/instagram-reels-views-checker) – Checks public view counts for a sheet of Instagram Reel links.
 - [Phlanx Instagram Engagement Calculator](https://phlanx.com/engagement-calculator) – Check account engagement rates.
 
 ## Marketing & Growth
