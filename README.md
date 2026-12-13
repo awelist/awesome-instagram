@@ -68,6 +68,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Zapier Instagram Integrations](https://zapier.com/apps/instagram-for-business/integrations) – Automate workflows with Instagram.
 - [Preview App](https://thepreviewapp.com/) – Plan and design Instagram feed layouts.
+- [Unfollowers Checker](https://unfollowerschecker.com/instagram) – Open-source browser script that lists the accounts you follow that don't follow you back, run in your own Instagram session without a password.
 
 ## Communities & Forums
 
