@@ -51,6 +51,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Data & Analytics
 
+- [FollowGlide Reels Comparison](https://followglide.com/instagram-reels-comparison/) – Compare shares and saves per 1,000 views across up to ten Instagram Reels and export the results as a CSV.
 - [Instagram Insights](https://business.instagram.com/insights) – Official analytics for business accounts.
 - [Social Blade: Instagram](https://socialblade.com/instagram/) – Public account stats and analytics.
 - [HypeAuditor](https://hypeauditor.com/) – Influencer analytics and audience verification.
