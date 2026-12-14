@@ -66,6 +66,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Third-Party Tools
 
+- [Best IG Captions](https://bestigcaptions.com/) – Free Instagram captions by mood and occasion, plus caption, hashtag and font generators.
 - [Zapier Instagram Integrations](https://zapier.com/apps/instagram-for-business/integrations) – Automate workflows with Instagram.
 - [Preview App](https://thepreviewapp.com/) – Plan and design Instagram feed layouts.
 
