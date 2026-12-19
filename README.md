@@ -48,6 +48,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Facebook Graph API Explorer](https://developers.facebook.com/tools/explorer/) – Test Graph API queries, including Instagram endpoints.
 - [Access Token Debugger](https://developers.facebook.com/tools/debug/accesstoken/) – Inspect and debug Instagram API tokens.
 - [Instagram App Dashboard](https://developers.facebook.com/apps/) – Manage your Instagram app integrations.
+- [hit](https://github.com/viftode4/hit) – Command-line tool that checks a video against Instagram Reel requirements and renders a 1080x1920 version. Python standard library only.
 
 ## Data & Analytics
 
