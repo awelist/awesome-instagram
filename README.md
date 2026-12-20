@@ -55,6 +55,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Social Blade: Instagram](https://socialblade.com/instagram/) – Public account stats and analytics.
 - [HypeAuditor](https://hypeauditor.com/) – Influencer analytics and audience verification.
 - [Phlanx Instagram Engagement Calculator](https://phlanx.com/engagement-calculator) – Check account engagement rates.
+- [What's a Good Engagement Rate on Instagram? (igtrackr)](https://igtrackr.com/guides/what-is-good-engagement-rate) – Guide to how Instagram engagement rate is calculated and typical ranges by follower count.
 
 ## Marketing & Growth
 
