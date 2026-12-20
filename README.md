@@ -68,6 +68,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Zapier Instagram Integrations](https://zapier.com/apps/instagram-for-business/integrations) – Automate workflows with Instagram.
 - [Preview App](https://thepreviewapp.com/) – Plan and design Instagram feed layouts.
+- [hit](https://github.com/viftode4/hit) – Command-line toolset for Instagram work: reads an account through the official API, checks and renders Reels, and publishes only what the owner approves.
 
 ## Communities & Forums
 
