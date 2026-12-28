@@ -1,41 +1,79 @@
-doc "Awesome Name" {
+doc "Awesome Instagram" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1021704055.svg)](https://doi.org/10.5281/zenodo.19680464) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of high-quality tools, libraries, resources, and guides for working with Instagram.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | This list is designed for developers, marketers, researchers, and content creators aiming to build, analyze, or grow with Instagram’s platform.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [Instagram for Developers](https://developers.facebook.com/docs/instagram) – Official Instagram platform documentation.
+    | - [Instagram Graph API](https://developers.facebook.com/docs/instagram-api) – Access Instagram Business accounts and user insights.
+    | - [Instagram Basic Display API](https://developers.facebook.com/docs/instagram-basic-display-api) – Fetch basic profile info and media from personal accounts.
+    | - [Instagram Business Help Center](https://business.instagram.com/getting-started) – Official guidance for businesses using Instagram.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "APIs & SDKs" {
+    | - [Instagram Graph API](https://developers.facebook.com/docs/instagram-api) – Primary API for accessing Instagram Business account data.
+    | - [Instagram Basic Display API](https://developers.facebook.com/docs/instagram-basic-display-api) – Limited access to user profile and media.
+    | - [pyInstagram](https://github.com/facebookarchive/python-instagram) – Deprecated Python SDK for Instagram (historical reference).
+    | - [Instagram4j](https://github.com/Instagram4j/Instagram4j) – Java library for interacting with Instagram (Unofficial).
+    | - [Instaloader](https://github.com/instaloader/instaloader) – Download public Instagram photos, videos, and metadata.
+  }
+
+  section "Development Tools" {
+    | - [Facebook Graph API Explorer](https://developers.facebook.com/tools/explorer/) – Test Graph API queries, including Instagram endpoints.
+    | - [Access Token Debugger](https://developers.facebook.com/tools/debug/accesstoken/) – Inspect and debug Instagram API tokens.
+    | - [Instagram App Dashboard](https://developers.facebook.com/apps/) – Manage your Instagram app integrations.
+  }
+
+  section "Data & Analytics" {
+    | - [Instagram Insights](https://business.instagram.com/insights) – Official analytics for business accounts.
+    | - [Social Blade: Instagram](https://socialblade.com/instagram/) – Public account stats and analytics.
+    | - [HypeAuditor](https://hypeauditor.com/) – Influencer analytics and audience verification.
+    | - [Phlanx Instagram Engagement Calculator](https://phlanx.com/engagement-calculator) – Check account engagement rates.
+  }
+
+  section "Marketing & Growth" {
+    | - [Later](https://later.com/) – Social media scheduling and analytics for Instagram.
+    | - [Buffer](https://buffer.com/) – Multi-platform social media management tool.
+    | - [Hootsuite](https://hootsuite.com/) – Plan and monitor Instagram content.
+    | - [Canva](https://www.canva.com/create/instagram-posts/) – Design tools specifically for Instagram visuals.
+    | - [Instagram Creator Studio](https://business.facebook.com/creatorstudio/) – Manage content, monetization, and insights for Instagram accounts.
+    | - [Sofia](https://www.sofia-post.com/en) – Schedule Instagram posts from a photo library and compare engagement across posts.
+  }
+
+  section "Third-Party Tools" {
+    | - [Zapier Instagram Integrations](https://zapier.com/apps/instagram-for-business/integrations) – Automate workflows with Instagram.
+    | - [Preview App](https://thepreviewapp.com/) – Plan and design Instagram feed layouts.
+  }
+
+  section "Communities & Forums" {
+    | - [r/Instagram](https://www.reddit.com/r/Instagram/) – General discussions about Instagram.
+    | - [r/InstagramMarketing](https://www.reddit.com/r/InstagramMarketing/) – Community for Instagram marketing topics.
+    | - [Stack Overflow: Instagram Graph API](https://stackoverflow.com/questions/tagged/instagram-graph-api) – Technical Q&A.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Social Media](https://github.com/brandonhimpfen/awesome-social-media)**
+    | - **[Awesome Digital Marketing](https://github.com/brandonhimpfen/awesome-digital-marketing)**
+    | - **[Awesome OSINT](https://github.com/brandonhimpfen/awesome-osint)**
+    | - **[Awesome Internet Freedom](https://github.com/brandonhimpfen/awesome-internet-freedom)**
   }
 
   section "Contribute" {
@@ -45,17 +83,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
