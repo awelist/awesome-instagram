@@ -60,6 +60,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Hootsuite](https://hootsuite.com/) – Plan and monitor Instagram content.
 - [Canva](https://www.canva.com/create/instagram-posts/) – Design tools specifically for Instagram visuals.
 - [Instagram Creator Studio](https://business.facebook.com/creatorstudio/) – Manage content, monetization, and insights for Instagram accounts.
+- [Overdrive Lab Agent](https://overdrivelab.com/agents) – Draft and review Instagram posts in a compatible AI app, then schedule approved posts.
 - [Sofia](https://www.sofia-post.com/en) – Schedule Instagram posts from a photo library and compare engagement across posts.
 
 ## Third-Party Tools
